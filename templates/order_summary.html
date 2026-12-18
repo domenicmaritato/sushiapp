@@ -1,0 +1,23 @@
+<html lang="en">
+
+</html>
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Order Summary</title>
+</head>
+
+<body>
+    <h1>Order Summary</h1>
+    <p>Table Number: {{ data.table_number }}</p>
+    <p>Customer Name: {{ data.customer_name }}</p>
+    <ul>
+        {% for item in data.order_items %}
+        <li>{{ item }}</li>
+        {% endfor %}
+    </ul>
+
+</body>
+
+</html>
